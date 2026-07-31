@@ -1,4 +1,4 @@
-# 🐱🍬 Cat & Candy — Guard Cat Motion Sensor Game
+# 🐱🍬 Cat & Candy — Cat Motion Sensor Game
 
 A Raspberry Pi project that turns a simple PIR motion sensor into a guard cat protecting a candy jar. A candy robber tries to steal the candy — the longer they hang around, the angrier the cat gets. Walk away and the cat goes back to sleep.
 
