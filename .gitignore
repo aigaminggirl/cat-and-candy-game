@@ -1,2 +1,4 @@
 # Assets (not redistributable — users provide their own)
 assets/
+
+.DS_Store
