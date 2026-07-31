@@ -1,0 +1,4 @@
+RPi.GPIO==0.7.1
+
+# System packages (install via apt, not pip):
+# sudo apt install mpv
